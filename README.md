@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Taran Ubbi
 
-<!--
-**TaranUbbi/TaranUbbi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **Oregon State University** interested in **Cybersecurity, Artificial Intelligence, and Intelligent Systems**.
 
-Here are some ideas to get you started:
+Currently seeking Summer 2027 internship opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+**Aptly Technology — Summer 2026 Internship**
+- Developed and evaluated a retrieval-augmented generation (RAG) prototype using Azure AI Search and GPT-4o mini.
+
+## Featured Projects
+
+- [Out the GC](https://out-the-gc-taran.taranubbi.chatgpt.site/app) — Team-built group travel planner featuring AI-assisted recommendations, preference collection, and voting.
+- [SeattleNow](https://github.com/TaranUbbi/seattlenow) — Full-stack platform aggregating Seattle weather, news, sports, and events.
+- [Image Filter](https://github.com/TaranUbbi/filter-image-processor) — Image processing in C.
+- [Runoff Election Simulator](https://github.com/TaranUbbi/runoff-election-simulator) — Ranked-choice voting simulation.
+
+## Technical Skills
+
+Python · JavaScript · C · HTML/CSS · Azure AI Search · RAG · Flask · APIs · Git
+
+## Connect
+
+[Portfolio](https://taranubbi.github.io/) | [Email](mailto:taran.ubbi@gmail.com)
